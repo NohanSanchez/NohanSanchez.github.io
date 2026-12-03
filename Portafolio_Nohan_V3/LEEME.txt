@@ -1,0 +1,3 @@
+PORTAFOLIO V3
+Abre index.html. Para GitHub Pages sube index.html y assets a la raíz del repositorio.
+Revisa autorización de las capturas PPP y fotografías antes de publicar. Se ocultaron datos de licencia, correo administrativo, identificador del control, dirección local y QR del prototipo. No se incluyen los PDF originales por privacidad.
